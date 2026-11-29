@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light" style="color-scheme:light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="light">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://zwscajqkqjwywqwylhnp.supabase.co; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>BOLDr Careers | Refunds and cancelling, 14-day refund</title>
@@ -245,7 +245,15 @@ h2{font-size:clamp(26px,7.4vw,34px)}
 @media (max-width:860px){.lg{grid-template-columns:1fr}.toc{position:static;flex-direction:row;flex-wrap:wrap}}
 
 </style>
-</head>
+<style id="w48-95-phone">/* [W48-95] 29 Nov: on phones the feedback button is the same side tab as on computers, with the word Feedback, not a round mic */
+@media (max-width:899px){
+ html body .fbx-tab{writing-mode:vertical-rl;top:50%;bottom:auto;left:auto;right:0;transform:translateY(-50%);width:auto;height:auto;padding:12px 7px;gap:7px;justify-content:center;border:2px solid #1E100C;border-right:0;border-radius:12px 0 0 12px;box-shadow:none;font:600 13px/1 var(--sf,system-ui);letter-spacing:.04em}
+ html body .fbx-tab .fbx-tabi svg{width:15px;height:15px}
+ html body .fbx-tab .fbx-tl{position:static;width:auto;height:auto;overflow:visible;clip:auto;white-space:nowrap}
+}
+
+@media (max-width:760px){input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=file]),select,textarea{font-size:16px!important}}
+</style></head>
 <body>
 <header class="hdr" id="hdr">
   <div class="hdr-in">
@@ -288,7 +296,7 @@ function set(t){if(t==='auto'){delete r.dataset.theme;r.style.colorScheme='';if(
 else{r.dataset.theme=t;r.style.colorScheme=t;if(m)m.content=t}
 bs.forEach(function(b){b.classList.toggle('on',b.dataset.t===t)});try{sessionStorage.setItem('thm',t)}catch(e){}}
 bs.forEach(function(b){b.addEventListener('click',function(){set(b.dataset.t)})});
-var st=function(){try{return sessionStorage.getItem('thm')}catch(e){return null}};var q=new URLSearchParams(location.search).get('theme');var t=q||st()||'auto';set(t);})();
+var st=function(){try{return sessionStorage.getItem('thm')}catch(e){return null}};var q=new URLSearchParams(location.search).get('theme');set('light');})();
 
 // DEV-ONLY logo lockup switch (delete with the .hsw block)
 (function(){var bs=document.querySelectorAll('.hsw-l button');if(!bs.length)return;
