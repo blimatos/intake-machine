@@ -307,7 +307,20 @@ h2{font-size:clamp(26px,7.4vw,34px)}
 :is(.tr2-clear,#bcx#bcx):hover{background-size:100% 2px!important}
 :is(.nm-now-go,.sb-go:not(.dk):not(.w),a.bk-btn.y,.bp-go,.scv-btn.sm.pr,.brv-btn:not(.atv-dl ~ .atv-dl),.tri-btn.nx-cont,.btn.btn-nav,.bx-q button,.obx-bt,.prow .btn:not(.sec),.tk-tb.tk-tbp,.sb-go.w,.sp-pl,a.b,.tri-btn.nm-mini,.atv-dl ~ .atv-dl,.co-links a,.prow .btn.sec,label.btn.sec,.scv-run-b .scv-btn.sm:not(.rm):not(.pr),.tk-tb:not(.tk-tbp),.th-ask,.fb-ask,.btn.sec,.rd2-btn.w,.fbtn,.btn.btn-o,.scv-btn.sm.rm,.bx-pa a,.bx-chips a,.bk-q,.bwx-sg,.sp-mt,.atv-seg button,.atv-qzq button,#nm-reloc button,.nw-pill,.tk-vw button,.dn:not([aria-pressed="true"]),.fq-nav a,.bk-tile,.tr2-card,.obx-o:not([aria-pressed="true"]),.nw-int:not(.on),#rail a,#bcx#bcx):disabled{translate:none!important;scale:1!important}
 @media (prefers-reduced-motion:reduce){:is(.nm-now-go,.sb-go:not(.dk):not(.w),a.bk-btn.y,.bp-go,.scv-btn.sm.pr,.brv-btn:not(.atv-dl ~ .atv-dl),.tri-btn.nx-cont,.btn.btn-nav,.bx-q button,.obx-bt,.prow .btn:not(.sec),.tk-tb.tk-tbp,.sb-go.w,.sp-pl,a.b,.tri-btn.nm-mini,.atv-dl ~ .atv-dl,.co-links a,.prow .btn.sec,label.btn.sec,.scv-run-b .scv-btn.sm:not(.rm):not(.pr),.tk-tb:not(.tk-tbp),.th-ask,.fb-ask,.btn.sec,.rd2-btn.w,.fbtn,.btn.btn-o,.scv-btn.sm.rm,.bx-pa a,.bx-chips a,.bk-q,.bwx-sg,.sp-mt,.atv-seg button,.atv-qzq button,#nm-reloc button,.nw-pill,.tk-vw button,.dn:not([aria-pressed="true"]),.fq-nav a,.bk-tile,.tr2-card,.obx-o:not([aria-pressed="true"]),.nw-int:not(.on),#rail a,.sb-home,.tk-stp,#bcx#bcx){translate:none!important;scale:1!important}}
-@media (max-width:640px){:is(.sp-pl,.co-links a,.th-ask,.fb-ask,.scv-run-b .scv-btn.sm:not(.rm):not(.pr),.btn.sec.sm,label.btn.sec.sm,.bk-q,.sp-mt,.nw-pill,.tk-stp,#bcx#bcx){min-height:44px!important}}</style></head>
+@media (max-width:640px){:is(.sp-pl,.co-links a,.th-ask,.fb-ask,.scv-run-b .scv-btn.sm:not(.rm):not(.pr),.btn.sec.sm,label.btn.sec.sm,.bk-q,.sp-mt,.nw-pill,.tk-stp,#bcx#bcx){min-height:44px!important}}</style><style id="bc-w123">
+/* W48-123: no headline or paragraph ends with one word alone (balance on headings, pretty on text) */
+h1,h2,h3,h4,h5,h6,summary,dt{text-wrap:balance}
+p,li,dd,figcaption,blockquote,td,th{text-wrap:pretty}
+/* short list items, captions and table cells: even lines */
+.gd-body li,.plan-more li,.num p,.runs .sec-hd p,.tbl td{text-wrap:balance}
+/* plans table: keep the last two words together only where the table has room (on a phone that would push a column out of view) */
+@media (min-width:600px){.ctable .nw{white-space:nowrap}}
+/* app: long question buttons never end on one word (salary choices keep their last two words together in the text) */
+.bk-qs .bk-q{text-wrap:pretty}
+/* phone: the long homepage heading runs past six lines, where balance stops working */
+@media (max-width:600px){.how .sec-hd h2{text-wrap:pretty}}
+</style>
+</head>
 <body>
 <header class="hdr" id="hdr">
   <div class="hdr-in">
